@@ -38,3 +38,4 @@ This is just a super beginner's project, just get someone's feet wet into the wo
 hope ya'll like it 🥰
 
 
+And yes, this whole readme was written and refactored by AI, but no, this project was built by me and solely me.
